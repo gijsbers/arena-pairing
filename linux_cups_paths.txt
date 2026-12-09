@@ -1,0 +1,18 @@
+# Reviewed against v0.28.16 research E, using v0.28.11 binaries.
+_internal/libavahi-client.so.3
+_internal/libavahi-common.so.3
+_internal/libcom_err.so.2
+_internal/libcups.so.2
+_internal/libgmp.so.10
+_internal/libgnutls.so.30
+_internal/libgssapi_krb5.so.2
+_internal/libhogweed.so.6
+_internal/libidn2.so.0
+_internal/libk5crypto.so.3
+_internal/libkeyutils.so.1
+_internal/libkrb5.so.3
+_internal/libkrb5support.so.0
+_internal/libnettle.so.8
+_internal/libp11-kit.so.0
+_internal/libtasn1.so.6
+_internal/libunistring.so.2

@@ -1,0 +1,1035 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Arena Pairing — User Guide v1.0.0</title><style>html{color:#22362a;background:white}body{font:16px/1.58 system-ui,sans-serif;max-width:850px;margin:32px auto;padding:0 24px}h1{font-size:2.25em;line-height:1.15;color:#315d45}h2{font-size:1.6em;color:#315d45;border-bottom:1px solid #d5ded2;padding-bottom:6px;margin-top:1.6em}h3{font-size:1.2em;margin-top:1.2em}a{color:#315d45}figure{margin:20px 0;break-inside:avoid}img{max-width:100%;height:auto;display:block;margin:auto;border:1px solid #c4cfc3}figcaption{font-size:.87em;text-align:center;color:#516457;margin:6px 0}table{border-collapse:collapse;width:100%;font-size:.9em;margin:1em 0}td,th{border:1px solid #d5ded2;padding:6px;text-align:left;vertical-align:top}th{background:#e2ebdf}pre{white-space:pre-wrap;background:#f0f3ef;padding:12px;border-radius:5px;font-size:.9em}code{font-size:.9em}p,li{orphans:2;widows:2}@page{size:A4;margin:18mm 17mm 19mm;@top-left{content:"Arena Pairing  |  User guide 1.0.0";color:#536b5c;font-size:9pt}@bottom-right{content:counter(page) " / " counter(pages);font-size:9pt;color:#536b5c}}@media print{body{margin:0;padding:0;max-width:none;font-size:10pt;line-height:1.4}h1{font-size:26pt}h2{font-size:17pt;margin-top:1.1em;break-after:avoid}h3{font-size:12pt;break-after:avoid}figure{margin:12pt 0}img{max-height:135mm;max-width:100%;object-fit:contain}table{font-size:9pt}tr{break-inside:avoid}pre{break-inside:avoid}.webnav{display:none}}</style></head><body><p class="webnav"><a href="./">Arena Pairing</a> · <a href="USER-GUIDE.pdf">PDF</a></p><h1 id="arena-pairing--user-guide">Arena Pairing — User Guide</h1>
+<p><em>Flexible ad hoc pairing for chess tournaments</em></p>
+<p><strong>More chess, less waiting.</strong></p>
+<p>English edition — v1.0.0</p>
+<p>Illustrations show example tournaments and may display an earlier
+version of the interface. All FIDE search examples use fictional
+data.</p>
+<h2 id="contents">Contents</h2>
+<ol type="1">
+<li><a href="#1-welcome-to-arena-pairing">Welcome to Arena
+Pairing</a></li>
+<li><a href="#2-installation-and-first-start">Installation and first
+start</a></li>
+<li><a href="#3-your-first-tournament">Your first tournament</a></li>
+<li><a href="#4-tournament-files">Tournament files</a></li>
+<li><a href="#5-players-and-availability">Players and
+availability</a></li>
+<li><a href="#6-rating-systems">Rating systems</a></li>
+<li><a href="#7-the-main-window">The main window</a></li>
+<li><a href="#8-understanding-pairing-suggestions">Understanding pairing
+suggestions</a></li>
+<li><a href="#9-starting-games">Starting games</a></li>
+<li><a href="#10-recording-results-and-managing-games">Recording results
+and managing games</a></li>
+<li><a href="#11-player-overviews-and-game-history">Player overviews and
+game history</a></li>
+<li><a href="#12-standings">Standings</a></li>
+<li><a href="#13-reusing-player-lists">Reusing player lists</a></li>
+<li><a href="#14-finding-players-in-a-fide-rating-list">Finding players
+in a FIDE rating list</a></li>
+<li><a href="#15-printing-and-saving-pdfs">Printing and saving
+PDFs</a></li>
+<li><a href="#16-personal-preferences">Personal preferences</a></li>
+<li><a href="#17-saving-backups-and-recovery">Saving, backups and
+recovery</a></li>
+<li><a href="#18-finishing-a-tournament">Finishing a tournament</a></li>
+<li><a href="#19-practical-examples">Practical examples</a></li>
+<li><a href="#20-frequently-asked-questions">Frequently asked
+questions</a></li>
+<li><a href="#21-quick-reference">Quick reference</a></li>
+</ol>
+<h2 id="1-welcome-to-arena-pairing">1. Welcome to Arena Pairing</h2>
+<p>Arena Pairing is a free, open-source desktop application for
+organisers of chess club competitions, informal tournaments and other
+chess gatherings. It is designed for events where players can start
+another game as soon as a suitable opponent becomes available.</p>
+<p>In a conventional round-based tournament, a player who finishes early
+may have to wait for the other games to end. Arena Pairing removes that
+requirement. New games can begin while others are still being played.
+Players may arrive late, take a break or leave early without disrupting
+a fixed round schedule.</p>
+<p>The aim is to encourage enjoyable games, reasonably balanced
+opposition, variety and appropriate challenges for players of different
+strengths. The application suggests opponents and helps the organiser
+keep track of the event. <strong>The organiser decides which games
+actually take place.</strong> Nothing is paired merely because a
+suggestion appears on the screen.</p>
+<p>Arena Pairing does not prescribe a playing time, control chess
+clocks, enforce the rules of chess or decide prizes. The application is
+not a Swiss-system pairing engine or an online arena scoring system.</p>
+<p>All tournament work takes place locally on your computer. There is no
+account, online tournament service or internet connection required
+during play. The organiser can use a single computer and announce the
+pairings verbally, or distribute printed pairings, or show them on a
+secondary screen.</p>
+<h2 id="2-installation-and-first-start">2. Installation and first
+start</h2>
+<h3 id="windows">Windows</h3>
+<p>Use the Windows x64 installer supplied for your version of Arena
+Pairing. The current installer targets 64-bit Windows 10 and 11. You do
+not need to install Python separately.</p>
+<ol type="1">
+<li>Open the installer and select your preferred installation
+language.</li>
+<li>Review the installation location. A fresh installation normally uses
+<code>%LOCALAPPDATA%\Programs\Arena Pairing</code>.</li>
+<li>Follow the setup wizard and launch Arena Pairing when installation
+has finished.</li>
+</ol>
+<p>Arena Pairing requires the Microsoft Visual C++ Redistributable
+(x64). If a suitable version is already present, setup proceeds
+normally. Otherwise, setup explains the requirement, shows the detected
+and required versions and asks for permission to download the runtime
+directly from Microsoft. Read the information before consenting. Windows
+may ask for administrator permission for the Microsoft installer. If a
+restart is required, restart Windows and run Arena Pairing setup again.
+If you decline or the prerequisite cannot be installed, setup stops.</p>
+<p>The Microsoft runtime is a shared system component and is not removed
+when you uninstall Arena Pairing. Keep your tournament files
+independently of the program installation.</p>
+<p><img alt="Windows installation location" src="screenshots/S01_Windows_install.png"/></p>
+<h3 id="linux">Linux</h3>
+<p>Download the x86-64 AppImage from the <a href="https://github.com/gijsbers/arena-pairing/releases/tag/v1.0.0">release
+page</a>. Save it in a directory of your choice and make it executable.
+For example:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a aria-hidden="true" href="#cb1-1" tabindex="-1"></a><span class="fu">chmod</span> +x ArenaPairing-v1.0.0-Linux-x86_64.AppImage</span>
+<span id="cb1-2"><a aria-hidden="true" href="#cb1-2" tabindex="-1"></a><span class="ex">./ArenaPairing-v1.0.0-Linux-x86_64.AppImage</span></span></code></pre></div>
+<p>The AppImage targets 64-bit Linux with glibc 2.35 or newer and
+compatible desktop libraries. If FUSE is unavailable, use
+<code>APPIMAGE_EXTRACT_AND_RUN=1</code> before the command. Native
+printing requires the system CUPS library; PDF export works without
+it.</p>
+<p>The application can also be run from its Python source. With Python
+3.13 and the required system libraries, open a terminal in the extracted
+source directory:</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb2-1"><a aria-hidden="true" href="#cb2-1" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> venv .venv</span>
+<span id="cb2-2"><a aria-hidden="true" href="#cb2-2" tabindex="-1"></a><span class="ex">.venv/bin/python</span> <span class="at">-m</span> pip install <span class="at">-r</span> requirements.txt</span>
+<span id="cb2-3"><a aria-hidden="true" href="#cb2-3" tabindex="-1"></a><span class="ex">.venv/bin/python</span> main.py</span></code></pre></div>
+<p>The dependency installation normally needs internet access; normal
+tournament operation does not. Linux system package requirements may
+differ by distribution. For distribution-specific build and system
+requirements, see <a href="https://github.com/gijsbers/arena-pairing/blob/v1.0.0/LINUX-BUILD.md">LINUX-BUILD.md</a>.</p>
+<h3 id="choosing-a-language">Choosing a language</h3>
+<p>On first start, use the language selector at the upper right of the
+menu bar. The available languages are Dutch, English, French, German and
+Spanish. You can subsequently change your language through <strong>View
+→ Settings</strong>. This guide uses the English interface.</p>
+<p>The program initially has no tournament open. This is normal: create
+a tournament or open an existing one to activate the relevant
+controls.</p>
+<h2 id="3-your-first-tournament">3. Your first tournament</h2>
+<p>Try a small practice event before using Arena Pairing at a club
+meeting. The following example uses four fictional players and the Elo
+rating system.</p>
+<ol type="1">
+<li>Choose <strong>File → New tournament</strong>. Enter a tournament
+name, select <strong>Elo rating</strong>, and save the new
+<code>.arena</code> file in a convenient folder.</li>
+<li>Use <strong>＋ Player</strong> (the add-player button) to register
+Anna (1500), Ben (1540), Clara (1600) and David (1640). Each new player
+becomes Ready.</li>
+<li>Look at the Ready table. Suggested opponents appear under
+<strong>Option 1</strong> through <strong>Option 4</strong>, depending
+on availability.</li>
+<li>Click a suggested opponent and review the pairing confirmation.
+Confirm the colours and, if desired, a board number. Alternatively, use
+<strong>Pair option 1</strong> to start all the games shown in that
+column.</li>
+<li>The paired players move to <strong>Games in progress</strong>.
+Imagine that one game finishes. Click its <strong>Plays</strong> cell
+and choose the correct result. The players return to Ready unless
+another availability has been requested.</li>
+<li>Continue pairing and recording results. Open
+<strong>Standings</strong> or <strong>Game history</strong> to inspect
+what has happened.</li>
+<li>Exit the application. Start it again and choose <strong>File → Open
+/ resume</strong> to reopen your practice file. There is no separate
+Save tournament command: confirmed changes have already been
+stored.</li>
+</ol>
+<p><img alt="New tournament" src="screenshots/S02_New_tournament.png"/></p>
+<p><img alt="Initial pairing suggestions" src="screenshots/S03_Pairing_suggestions.png"/></p>
+<h2 id="4-tournament-files">4. Tournament files</h2>
+<p>Each tournament is stored in its own <code>.arena</code> file. It
+contains the tournament name, rating system, players, games, results and
+recorded changes. The file is the record of the event; it is not simply
+a player list.</p>
+<p>When creating a tournament, you choose its displayed name and its
+filename separately. The displayed name appears in reports. Select the
+rating system carefully: it applies to the whole tournament and cannot
+be changed through the normal interface after creation. The chosen
+system is remembered as the default for the next new tournament. Use
+<strong>File → Rename tournament…</strong> to change the displayed name
+without changing the filename or creating a new tournament.</p>
+<p><strong>File → Open / resume</strong> opens the actual event,
+including its players, results and any unfinished games. Opening a
+previous tournament is different from importing its players into a new
+tournament (see section 13).</p>
+<p>After reopening an unfinished event, check the Ready list and Games
+in progress. Enter any results that were completed while the application
+was closed. Use one organiser and one active copy of a tournament file;
+do not attempt to combine independently edited copies.</p>
+<h2 id="5-players-and-availability">5. Players and availability</h2>
+<h3 id="adding-and-editing-players">Adding and editing players</h3>
+<p>Use the add-player button or <strong>Manage players → Add
+player</strong>. Enter a name and a starting rating. Names are free
+text; for an informal club event, first names may suffice. If two people
+have the same name, add an initial or another distinguishing detail.
+Duplicate names are not accepted, even when they differ only in
+capitalisation.</p>
+<p><strong>Manage players</strong> provides a list of all participants.
+Select a player, edit the name, rating or availability, and choose
+<strong>Save</strong>. The dialogue remains open so you can edit several
+players in succession. If you change selection or close the dialogue
+with unsaved edits, the application asks what to do with them. A rating
+correction does not erase the player's games or points, but it resets
+the internal performance estimate to the new base rating at the time of
+the correction.</p>
+<h3 id="player-states">Player states</h3>
+<table>
+<thead>
+<tr class="header">
+<th>State</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ready</td>
+<td>Available for a new game.</td>
+</tr>
+<tr class="even">
+<td>Playing</td>
+<td>Already involved in a game; cannot be paired again.</td>
+</tr>
+<tr class="odd">
+<td>Paused</td>
+<td>Temporarily unavailable, for example during a coffee break.</td>
+</tr>
+<tr class="even">
+<td>Stopped</td>
+<td>No longer taking part for now. Previous results remain in the
+tournament.</td>
+</tr>
+</tbody>
+</table>
+<p>Only Ready players appear in pairing suggestions. Paused and Stopped
+players appear in the separate availability list. To return such a
+player to play, click the status cell in that list and select
+<strong>Ready</strong>. You can also change availability through Manage
+players. Stopped does not delete a player or prevent a later return.</p>
+<p>If a player is Playing, use Manage players to set the desired
+availability <strong>after</strong> the current game. This does not
+prematurely finish or interrupt the game. The full result dialogue also
+lets you choose each player's subsequent availability.</p>
+<p><img alt="Manage players" src="screenshots/S04_Manage_players.png"/></p>
+<h2 id="6-rating-systems">6. Rating systems</h2>
+<p>Choose either the club scale or Elo when creating a tournament. Do
+not mix the two within the same tournament.</p>
+<h3 id="club-scale-110">Club scale (1–10)</h3>
+<p>This is a simple local estimate of playing strength: 1 represents the
+weakest end of the scale, 10 the strongest. Ratings can include one
+decimal place, such as 5.3. The arrow controls move to the next or
+previous whole number; direct decimal entry remains possible. The club
+determines how to assign meaningful values consistently. There is no
+official conversion table between this scale and Elo.</p>
+<h3 id="elo-rating">Elo rating</h3>
+<p>Enter a player's known or estimated Elo as a whole number. The
+application accepts values from 1 to 4000 as input limits, not as a
+statement about actual world ratings. The Elo system is particularly
+useful when the players already have comparable ratings or when
+importing a local FIDE rating list.</p>
+<h3 id="base-rating-and-internal-playing-strength">Base rating and
+internal playing strength</h3>
+<p>The number in parentheses next to a player's name is the <strong>base
+rating</strong> entered by the organiser. It does not automatically
+change after each result.</p>
+<p>Internally, Arena Pairing adjusts its estimate of playing strength as
+games finish, taking into account the opponents' estimated strength and
+the result. It also considers recent form and, to a limited extent,
+standings. These internal calculations help select future opponents.
+They are intentionally not shown as additional ratings or pairing
+scores.</p>
+<p>For example, a player who repeatedly wins against similarly rated
+opposition may receive more challenging suggestions. A player on a
+losing streak may receive more approachable suggestions. None of these
+adjustments creates an official Elo rating or changes any player's
+tournament points.</p>
+<h2 id="7-the-main-window">7. The main window</h2>
+<p>The default <strong>Combined</strong> layout brings together the
+following areas:</p>
+<ul>
+<li><strong>Ready:</strong> players waiting for an opponent, with the
+longest waiting first. Their names, base ratings, last results and
+suggested opponents are displayed.</li>
+<li><strong>Pair option buttons:</strong> start the pairs in a chosen
+column. The number in parentheses is the number of games in that
+column.</li>
+<li><strong>Games in progress:</strong> White, Black, optional board
+number, start time and result control for ongoing games.</li>
+<li><strong>Action buttons:</strong> enter results, swap colours, add
+and manage players, pair manually, view standings, game history and the
+event log.</li>
+<li><strong>Paused / stopped:</strong> participants who are not
+currently available, shown when applicable.</li>
+</ul>
+<p>The counters distinguish Ready, Playing, Paused and Stopped players.
+A Playing count of six means six players, not six games.</p>
+<h3 id="the-last-2-column">The Last 2 column</h3>
+<p>The symbols show a player's two most recent completed results, from
+oldest on the left to newest on the right:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Symbol</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>+</code></td>
+<td>Win</td>
+</tr>
+<tr class="even">
+<td><code>=</code></td>
+<td>Draw</td>
+</tr>
+<tr class="odd">
+<td><code>−</code></td>
+<td>Loss</td>
+</tr>
+</tbody>
+</table>
+<p>For instance, <code>− +</code> means a loss followed by a win. With
+only one completed game, only one symbol is shown. With no completed
+games, the cell is empty. Cancelled and unfinished games are not
+included.</p>
+<h3 id="making-room-on-the-screen">Making room on the screen</h3>
+<p>In the Combined layout, drag the horizontal splitter to allocate more
+space to either the Ready or ongoing-games section. <strong>View →
+Automatic layout</strong> restores automatic space distribution. The
+other screen layouts are described in section 16. Scroll where necessary
+if the available screen space is insufficient.</p>
+<p><img alt="Main window during a tournament" src="screenshots/S05_Pairing_options.png"/></p>
+<h2 id="8-understanding-pairing-suggestions">8. Understanding pairing
+suggestions</h2>
+<h3 id="four-alternative-sets-of-pairings">Four alternative sets of
+pairings</h3>
+<p>The columns Option 1 to Option 4 represent alternatives for the
+current Ready group, not four future rounds. Within each column, a
+player appears in at most one pair. If Anna is paired with Ben in Option
+1, Ben's row shows Anna in the same column: these two cells represent
+<strong>one game</strong>, not two.</p>
+<p>A column aims to pair as many eligible players as possible, then to
+avoid immediate rematches and favour suitable opponents. A particular
+pair appears in at most one option column. There may be fewer than four
+options, and some cells may remain empty. With an odd number of
+available players, at least one person must wait. A blank cell can also
+mean that no suitable remaining pairing is available for that
+column.</p>
+<p>Choosing one game or one whole column changes the group of available
+players. Suggestions are recalculated as the event progresses, including
+periodically (normally every 30 seconds when the interface is idle).
+There is no reservation of the remaining option columns for later
+play.</p>
+<h3 id="what-makes-an-opponent-suitable">What makes an opponent
+suitable?</h3>
+<p>The pairing model balances several considerations:</p>
+<ul>
+<li>Comparable internal playing strength, with protection against
+extreme mismatches.</li>
+<li>Variety of opponents and a preference against immediate
+rematches.</li>
+<li>Recent results, to offer appropriate encouragement or
+challenge.</li>
+<li>Waiting time, gradually relaxing some preferences rather than making
+players wait unnecessarily.</li>
+</ul>
+<p>It may show less suitable alternatives when there are few good
+choices. A tooltip can indicate a recent encounter, a less suitable
+opponent or the only option. When exactly two players are Ready, a
+repeat or a less suitable pairing may still be proposed, within the
+model's absolute strength limit. The organiser can use Manual pairing if
+a deliberate pairing is needed outside the suggestions.</p>
+<p>These are preferences rather than universal tournament rules. No
+mathematical ranking of the suggestions replaces the organiser's
+judgement.</p>
+<h3 id="negative-numbers-beside-an-opponent">Negative numbers beside an
+opponent</h3>
+<p>A notation such as <code>Elfie (1450) -4, -5</code> means that the
+player named at the <strong>left of that row</strong> met Elfie four and
+five completed personal games ago. It does not describe Elfie's last
+four or five games, and it does not refer to tournament-wide game
+numbers or rating losses.</p>
+<p>Consider this fictional example, from Bobby's perspective:</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Bobby's personal game</th>
+<th>Opponent</th>
+<th style="text-align: right;">Ago</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td>Monroe</td>
+<td style="text-align: right;">-1</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td>Jackson</td>
+<td style="text-align: right;">-2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td>Mordor</td>
+<td style="text-align: right;">-3</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td>Elfie</td>
+<td style="text-align: right;">-4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td>Elfie</td>
+<td style="text-align: right;">-5</td>
+</tr>
+</tbody>
+</table>
+<p>The most recent completed game is <code>-1</code>, the previous
+completed game <code>-2</code>, and so on. In Bobby's row, Elfie's
+suggestion therefore shows <code>-4, -5</code>. The reciprocal
+suggestion in Elfie's row may have different numbers, since Elfie may
+have played a different number of games in the meantime.</p>
+<p>Move the pointer over a suggestion to read its tooltip. Right-click a
+suggestion and choose either player's <strong>Player overview</strong>
+to inspect their completed games without starting a pairing. In Bobby's
+overview, the <strong>Ago</strong> column explains the numbers in
+Bobby's row. See section 11.</p>
+<p><img alt="Pairing suggestion and context menu" src="screenshots/S06_Pairing_suggestion.png"/></p>
+<h2 id="9-starting-games">9. Starting games</h2>
+<h3 id="one-suggested-game">One suggested game</h3>
+<p>Left-click a proposed opponent in an option column. In
+<strong>Confirm pairing</strong>, check the two names, the number of
+earlier encounters and the proposed White/Black assignment. You may
+reverse the colours or select a board number before confirming.
+Cancelling the dialogue leaves the proposal uncommitted.</p>
+<p>After confirmation, the two participants become Playing. They
+disappear from the Ready list and from all other pairing suggestions.
+The game appears under Games in progress with its recorded start
+time.</p>
+<h3 id="a-whole-option-column">A whole option column</h3>
+<p>Use <strong>Pair option 1</strong>, <strong>Pair option 2</strong>,
+and so on to commit the whole displayed set of pairs at once. There is
+no individual confirmation dialogue for each game in that set, so check
+the column first. The number beside the button counts the actual games.
+Empty columns are disabled.</p>
+<p>The application checks the entire set before committing it. A
+conflict or stale selection must not result in only part of the column
+being paired. Review the updated display if a proposal is no longer
+available.</p>
+<h3 id="manual-pairing">Manual pairing</h3>
+<p>Choose <strong>Manual pairing</strong>, select two different Ready
+players, review previous meetings and personal-game references, and
+choose colours and a board in the same dialogue. Select
+<strong>OK</strong> to commit the game. This lets you intentionally pair
+players who are not suggested, for example for a particular challenge or
+an agreed deciding game. A player who is already Playing, Paused or
+Stopped must first become available before being paired.</p>
+<p><img alt="Manual pairing: players, previous meetings, colours and board" src="screenshots/S18_Manual_pairing.png"/></p>
+<h3 id="colours-and-board-numbers">Colours and board numbers</h3>
+<p>Arena Pairing proposes colours to balance each participant's
+completed White and Black games. It also prefers alternating colours
+when opponents meet again and avoids repeated colours where the
+higher-priority balance permits. The organiser can override the
+proposal.</p>
+<p>A board number is optional. If supplied, it must not already be
+occupied by another ongoing game. A completed or cancelled game releases
+its board number for reuse, but retains the historical number in Game
+history.</p>
+<p>For automatic numbering, enable <strong>View → Settings → Assign
+board numbers automatically</strong>. New games receive the lowest
+available positive board numbers. You can override an individual
+proposed number with another free number. When automatic numbering is
+enabled, leaving the board unassigned in the confirmation dialogue still
+causes a number to be assigned. Disable the preference if you want new
+games without automatic board assignments. Existing games are not
+renumbered when the preference changes.</p>
+<p><img alt="Confirm pairing" src="screenshots/S07_Confirm_pairing.png"/></p>
+<h2 id="10-recording-results-and-managing-games">10. Recording results
+and managing games</h2>
+<h3 id="quick-result-entry">Quick result entry</h3>
+<p>In <strong>Games in progress</strong>, click the
+<strong>Plays</strong> cell of the appropriate game. Choose:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Result</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1–0</td>
+<td>White wins</td>
+</tr>
+<tr class="even">
+<td>½–½</td>
+<td>Draw</td>
+</tr>
+<tr class="odd">
+<td>0–1</td>
+<td>Black wins</td>
+</tr>
+<tr class="even">
+<td>Cancel</td>
+<td>Cancel the pairing without a result (confirmation required)</td>
+</tr>
+</tbody>
+</table>
+<p>Selecting a score records it immediately. Check the names and colours
+before choosing. Merely scrolling or dismissing the menu does not record
+a result.</p>
+<p>The players normally become Ready again. A previously requested pause
+or stop is respected. New suggestions are generated for the available
+group; no further games are started automatically.</p>
+<h3 id="result-entry-with-subsequent-availability">Result entry with
+subsequent availability</h3>
+<p>Select an ongoing game and use <strong>Result</strong>, or
+double-click its White, Black or Start cell. The full <strong>Enter
+result</strong> dialogue allows you to choose the score and what each
+player will do afterwards: Ready, Paused or Stopped. This is convenient
+when a participant wants a break or is leaving after the game.</p>
+<h3 id="changing-colours-or-boards">Changing colours or boards</h3>
+<p>Select the ongoing game and use <strong>Swap colours</strong>. Review
+the confirmation before accepting. To change its board number, click the
+Board cell and enter a free number or leave it unassigned. The up/down
+controls skip occupied boards.</p>
+<h3 id="cancelling-a-game">Cancelling a game</h3>
+<p>Use Cancel in the Plays menu when a pairing was registered but the
+game should not count. Confirm the cancellation. No points or completed
+encounter are recorded; the cancelled entry is retained in the general
+Game history. This is not the same as a draw.</p>
+<h3 id="correcting-an-earlier-result">Correcting an earlier result</h3>
+<p>Open <strong>Game history</strong>, select a completed game and
+choose <strong>Correct result</strong>. Enter the correct score. The
+application recalculates the affected scores and internal strength
+history. Existing ongoing games are not re-paired. The event log keeps a
+record of the correction.</p>
+<p><img alt="Result menu" src="screenshots/S08_Plays_menu.png"/></p>
+<h2 id="11-player-overviews-and-game-history">11. Player overviews and
+game history</h2>
+<h3 id="player-overview">Player overview</h3>
+<p>Use any of these routes:</p>
+<ul>
+<li>Click <strong>Last 2</strong> for a Ready player to open the
+overview immediately, even when the player has not completed a
+game.</li>
+<li>Single-click a Ready, Paused or Stopped player's name. If the player
+has completed games, the overview opens after a short delay; otherwise
+Manage players opens.</li>
+<li>Right-click a populated pairing option and select either player's
+overview.</li>
+</ul>
+<p>Double-clicking a name in the Ready or Paused / stopped list opens
+Manage players directly, rather than the overview.</p>
+<p>The overview shows the base rating, current status, rank (if ranked),
+score and number of completed games, wins/draws/losses, and completed
+personal games in reverse order. The <strong>No.</strong> column is the
+player's own sequential completed-game number. <strong>Ago</strong>
+counts backwards from their most recent completed game; it is not the
+same as No. and is not a global game number. Hover over the Ago column
+heading for an explanation. Opponent, colour and points are from that
+player's perspective.</p>
+<p>The <strong>Print…</strong> button opens a printable version of the
+personal overview. The printed report includes personal game numbers but
+does not include the separate Ago column displayed on screen.
+<strong>Manage players</strong> in the overview opens the player editor
+where changes are permitted.</p>
+<p><img alt="Player overview and personal game history" src="screenshots/S09_Player_overview.png"/></p>
+<h3 id="game-history">Game history</h3>
+<p>The general <strong>Game history</strong> contains every registered
+game, including completed, ongoing and cancelled games. Unlike the
+personal overview, it uses tournament-wide game identifiers. These
+identifiers need not be consecutive.</p>
+<p>The history records White, Black, result or game status, start time,
+duration and optional board. Duration is shown as hours:minutes:seconds,
+for example <code>1:33:34</code>. Hours may exceed 24. This is elapsed
+time between the recorded pairing and completion/cancellation (or the
+current snapshot time if still ongoing), not chess-clock thinking time.
+Closing the application does not stop that elapsed time. If you record a
+result several days later, the duration may therefore be very large.</p>
+<p>Names and base ratings shown in historical views use the current
+player details. Corrected scores are shown in the history. Use the event
+log if you need to inspect recorded changes.</p>
+<p><img alt="Game history" src="screenshots/S10_Game_history.png"/></p>
+<h3 id="event-log">Event log</h3>
+<p>The <strong>Log</strong> button opens the chronological event log. It
+includes timestamps, event types and stored details, useful for tracing
+player edits, pairings, cancellations and corrections. It is a technical
+inspection view, not a separate editable results list.</p>
+<h2 id="12-standings">12. Standings</h2>
+<p>Open <strong>Standings</strong> to see participants ordered by their
+total points. A win is worth 1 point, a draw ½ and a loss 0. No streak
+multiplier, speed bonus or rating bonus is added to the score.</p>
+<p>The <strong>Score / Games</strong> field shows total points followed
+by the number of completed games. For example, <code>3.5 / 5</code>
+means 3½ points from five games. <strong>W / D / L</strong> gives wins,
+draws and losses.</p>
+<p>Players with equal points share a rank; the next rank skips the tied
+positions (for example 1, 2, 2, 4). Participants who have not yet
+completed a game have no rank and appear below the ranked players in the
+default order, even below ranked players with zero points. Paused and
+Stopped players retain their scores and ranks.</p>
+<p>Click column headers to sort the displayed table for inspection. This
+does not change the tournament's scoring or rank; the printed standings
+use the official points order for this event.</p>
+<p>Because players can play different numbers of games, total points
+also reflect participation. Agree in advance how the club will treat
+this if prizes or a final winner are important. Arena Pairing does not
+automatically break ties or determine prizes.</p>
+<p><img alt="Standings" src="screenshots/S11_Standings.png"/></p>
+<h2 id="13-reusing-player-lists">13. Reusing player lists</h2>
+<p>A player list is useful for regular club evenings. It contains names
+and base ratings, not game results or internal performance
+estimates.</p>
+<h3 id="loading-an-existing-list">Loading an existing list</h3>
+<p>Create or open the intended tournament and select <strong>Actions →
+Load players…</strong>. Choose a CSV file or a previous
+<code>.arena</code> tournament file. A selection dialogue opens. Search
+by name, tick the players you want to add, fill in missing ratings in
+the current rating system and choose their initial availability. Players
+already present are marked and cannot be imported a second time.
+Existing player data is not overwritten.</p>
+<p><strong>Select all</strong> and <strong>Deselect all</strong> in this
+import dialogue affect the currently visible eligible rows, so check the
+selected count when using the name filter. Previously selected hidden
+rows can still be imported. Confirm with <strong>Add players</strong>.
+The original source file is not changed.</p>
+<h3 id="preparing-a-csv-file">Preparing a CSV file</h3>
+<p>Save plain UTF-8 CSV with a header. Arena Pairing recognises
+semicolon, comma or tab separators; a name column called
+<code>Name</code> or <code>Naam</code> is required. Optional rating
+columns include <code>Club</code> (or <code>Clubsterkte</code>) and
+<code>Elo</code> (or <code>Elo rating</code>). Each name must be unique.
+For example:</p>
+<pre class="csv"><code>Name;Club;Elo
+Anna;5.5;1500
+Ben;6;1540
+Clara;6.5;1600
+David;;1640</code></pre>
+<p>Only the column for the current tournament's rating system is used.
+Missing ratings must be supplied before importing selected players. A
+name-only list is also valid as a starting point. Do not assume that a
+missing club rating will be calculated from an Elo rating, or vice
+versa.</p>
+<h3 id="saving-a-list-for-next-time">Saving a list for next time</h3>
+<p>Choose <strong>Actions → Save player list…</strong> and choose a CSV
+filename. The export includes all registered participants, including
+Paused and Stopped players, and their current base ratings. The exported
+header is <code>Naam;Clubsterkte;Elo</code>; the unused rating system is
+left blank. This file is suitable for subsequent import or editing in a
+spreadsheet application. It is not a tournament backup.</p>
+<p><img alt="Load players" src="screenshots/S12_Load_players.png"/></p>
+<h2 id="14-finding-players-in-a-fide-rating-list">14. Finding players in
+a FIDE rating list</h2>
+<p>For an Elo tournament that is not Closed, <strong>Actions → Find FIDE
+player…</strong> helps you retrieve a name and rating from a local
+rating list.</p>
+<ol type="1">
+<li>Obtain and extract a compatible FIDE fixed-width Standard rating
+list text file in advance. Arena Pairing does not download the list
+itself.</li>
+<li>In Find FIDE player, choose <strong>Choose FIDE list…</strong> and
+select the extracted text file.</li>
+<li>Enter a name (or several parts of a name in any order) or an exact
+FIDE ID. You may also specify a three-letter federation code, such as
+BEL. Name searches ignore case and accents.</li>
+<li>Select <strong>Search</strong>. Check the rating-list month and the
+identity of the desired player. At most 200 matching records are
+displayed; refine the search when necessary.</li>
+<li>Select the correct record and choose <strong>Add player</strong>.
+The normal Add player dialogue opens with the name and rating already
+filled in. Verify or edit these before confirming.</li>
+</ol>
+<p>For practice, download the <a href="examples/FIDE-demo-DEC26.txt">fictional FIDE-format demonstration
+list</a> and search for <code>Demo</code>. These records are invented
+and are not official FIDE data.</p>
+<p>The search results also show federation, FIDE ID, title, birth year
+and flag to help distinguish players. Only the name and base Elo are
+transferred into the tournament. No FIDE ID or birth year is imported as
+a separate tournament field. There are no automatic rating updates or
+transmissions to FIDE.</p>
+<p>Use a recent list from a reliable source and remember that an unrated
+player may not appear in the results. The chosen file is remembered
+during the application session. If the format is not recognised, check
+that you have extracted a compatible text list rather than selecting the
+compressed download.</p>
+<p><img alt="Fictional FIDE search example" src="screenshots/S13_Fide_search.png"/></p>
+<h2 id="15-printing-and-saving-pdfs">15. Printing and saving PDFs</h2>
+<p>Choose <strong>File → Print</strong> to open one of the reports
+listed below. Options that are not applicable may be disabled.
+Standings, Game history and Player overview also offer their own Print
+button.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Report</th>
+<th>Contents</th>
+<th>English filename label</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>New pairings</td>
+<td>Last successfully registered individual pairing or whole option
+column during this session; current colours and boards; blank result
+field</td>
+<td>Pairings</td>
+</tr>
+<tr class="even">
+<td>Games in progress</td>
+<td>Games currently being played, with board and start time</td>
+<td>Games</td>
+</tr>
+<tr class="odd">
+<td>Standings</td>
+<td>Points, completed games and W/D/L in points order</td>
+<td>Standings</td>
+</tr>
+<tr class="even">
+<td>Player list</td>
+<td>Alphabetical roster with base ratings and current status</td>
+<td>List</td>
+</tr>
+<tr class="odd">
+<td>Game history</td>
+<td>All registered games and their current results or statuses</td>
+<td>History</td>
+</tr>
+<tr class="even">
+<td>Player overview</td>
+<td>One player's completed games and summary</td>
+<td>Player</td>
+</tr>
+<tr class="odd">
+<td>Player overviews…</td>
+<td>Selected personal reports in one document</td>
+<td>Players</td>
+</tr>
+</tbody>
+</table>
+<p>New pairings is not a report of all games or of an entire fixed
+round. The report excludes cancelled games and uses the actual committed
+game identifiers. Reopening a tournament does not reconstruct the most
+recent batch for this report; use Games in progress or Game history
+instead.</p>
+<h3 id="preview-and-output">Preview and output</h3>
+<p>Review the print preview, use the previous/next page buttons and zoom
+controls as required. Reports are formatted for a white paper background
+and do not inherit dark screen themes. The preview represents a snapshot
+of the event when you opened it, including the report creation time. To
+obtain updated results, close it and generate a new report.</p>
+<p>Choose <strong>Print…</strong> to select a printer, or <strong>Save
+PDF…</strong> to write a PDF directly. For example, a Games in progress
+report might receive the suggested filename:</p>
+<pre class="text"><code>Friday Chess-Games-2026-12-05 1930.pdf</code></pre>
+<p>The short report label follows your language setting. An individual
+player report also includes the player's name. You can change the
+proposed filename and location. Two snapshots created in the same minute
+may have the same proposed name, so choose a different name if you wish
+to keep both.</p>
+<h3 id="printing-several-player-overviews">Printing several player
+overviews</h3>
+<p>Choose <strong>File → Print → Player overviews…</strong>. Tick the
+desired names, using the search field if needed. Players without
+completed games can also be selected. Check the count, then choose
+<strong>Print preview</strong>. Each selected player's report begins on
+a new sheet, in alphabetical order.</p>
+<p>In this print-selection dialogue, Select all and Deselect all affect
+the entire roster, including names hidden by the search filter. This
+differs from the player import dialogue. Check the count before
+proceeding.</p>
+<p><img alt="Select player overviews for printing" src="screenshots/S14_Print_player.png"/></p>
+<p><img alt="Game history print preview" src="screenshots/S15_Print_gamehistory.png"/></p>
+<h2 id="16-personal-preferences">16. Personal preferences</h2>
+<p>Choose <strong>View → Settings</strong> to change the interface
+language, font size, colour scheme and automatic board numbering. Select
+<strong>Apply</strong> to confirm. These are personal application
+settings, independent of the tournament file.</p>
+<p>The font range is 8–24 points, with 11 points as the default. Use
+<strong>View</strong> to increase, decrease or reset the font size
+without opening Settings. The available colour schemes are System
+default, Sage green, Slate blue, Warm ivory and Dark graphite. A change
+of appearance does not change the players, games or suggestions.</p>
+<p><strong>View → Screen layout</strong> provides three
+alternatives:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Layout</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Combined</td>
+<td>Ready and ongoing games together in one window, with a movable
+splitter.</td>
+</tr>
+<tr class="even">
+<td>Tabs</td>
+<td>Switch between the Ready and Games in progress panels in a tabbed
+view.</td>
+</tr>
+<tr class="odd">
+<td>Separate windows</td>
+<td>Show the Ready panel and ongoing games in separate windows, useful
+with additional screen space.</td>
+</tr>
+</tbody>
+</table>
+<p>Preferences are remembered for later sessions.
+<strong>Defaults</strong> in Settings proposes Dutch, 11 pt, System
+default and automatic board numbering off. Apply the proposed settings
+to use them; the screen layout is selected separately in View.</p>
+<p>Arena Pairing uses visual rather than audible notifications for its
+own information, warning and confirmation dialogues. Operating-system
+messages outside the application may still produce sounds.</p>
+<p><img alt="Settings" src="screenshots/S16_Settings_English.png"/></p>
+<h2 id="17-saving-backups-and-recovery">17. Saving, backups and
+recovery</h2>
+<h3 id="automatic-saving">Automatic saving</h3>
+<p>Every confirmed tournament change is saved immediately to the
+<code>.arena</code> file. No periodic manual save is needed. The
+application uses transactional storage, so an incomplete write should
+not leave a partially registered set of pairings. Changes still waiting
+for confirmation in a dialogue are not part of the saved state.</p>
+<h3 id="automatic-and-manual-backups">Automatic and manual backups</h3>
+<p>The application attempts to create or update an automatic backup
+beside the tournament file after confirmed changes. For
+<code>Friday.arena</code>, this is normally
+<code>Friday.arena.backup</code>. It is a current reserve copy, not a
+collection of all previous versions.</p>
+<p>Use <strong>File → Create backup</strong> to create an additional
+copy at a location of your choice. Keep occasional independent copies,
+ideally on another storage device. The automatic copy on the same disk
+does not protect against disk failure, loss of the computer or
+accidental deletion of both files.</p>
+<p>If the application reports that the tournament was saved but the
+automatic backup failed, take the warning seriously: the main file and
+its backup are separate. Check available disk space and write
+permissions, preserve the current tournament file and create a manual
+backup at a suitable location.</p>
+<h3 id="recovering-a-tournament">Recovering a tournament</h3>
+<p>If the main file is inaccessible or you need to return to a backup,
+choose <strong>File → Restore backup</strong>. Select the backup source
+and choose a <strong>new</strong> destination filename. The restored
+copy is then opened as the active tournament; the source backup is not
+overwritten.</p>
+<p>Check the restored players, games and results. Any changes made after
+that backup was created may need to be recorded again. Keep the original
+file and backup until you have verified the restored event.</p>
+<p>After an interruption or restart, first try opening the main
+tournament normally. If it opens successfully, reconcile the recorded
+ongoing games with the actual board situation before continuing.</p>
+<h2 id="18-finishing-a-tournament">18. Finishing a tournament</h2>
+<p>Choose <strong>Actions → Tournament phase</strong> to control whether
+automatic pairing suggestions are available and whether the event is
+open for changes.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Phase</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Active</td>
+<td>Normal operation with automatic suggestions, individual or column
+pairings and manual pairings.</td>
+</tr>
+<tr class="even">
+<td>Finishing</td>
+<td>Automatic suggestions stop. Existing games can be completed;
+deliberate manual pairings are still possible.</td>
+</tr>
+<tr class="odd">
+<td>Closed</td>
+<td>No further player or game changes. Existing records remain available
+for viewing, export and printing.</td>
+</tr>
+</tbody>
+</table>
+<p>A practical approach near the end of the evening is to change to
+Finishing, complete remaining games, correct any mistakes, then select
+Closed. You cannot close a tournament while games remain in progress. If
+a closed tournament genuinely needs further play or correction, use
+Tournament phase to explicitly reopen it before making changes.</p>
+<p>Print the final standings and any desired player overviews, create an
+independent backup and retain the <code>.arena</code> file for future
+reference. Closing the application itself is not equivalent to changing
+the tournament phase to Closed.</p>
+<p><img alt="Tournament phase" src="screenshots/S17_Tournament_phase.png"/></p>
+<h2 id="19-practical-examples">19. Practical examples</h2>
+<h3 id="a-regular-club-evening">A regular club evening</h3>
+<p>Create a fresh event and load the club roster saved last time. Select
+the people who are present and check their ratings. Start a suitable
+column of pairings, and add later arrivals individually. When players
+finish, record their results and propose new opponents without waiting
+for a round to end.</p>
+<h3 id="a-player-wants-a-break">A player wants a break</h3>
+<p>If the player is Ready, set Paused in Manage players. If already
+Playing, set their availability after the game to Paused or choose
+Paused in the full result dialogue. When the player returns, click their
+status in Paused / stopped and choose Ready. Their previous points and
+games remain intact.</p>
+<h3 id="only-two-players-are-waiting">Only two players are waiting</h3>
+<p>The application may suggest a repeat pairing rather than leaving them
+waiting unnecessarily. Inspect their previous encounters and playing
+strengths. Decide whether to start that game, wait for a third or fourth
+player to become available, or choose another manual arrangement when
+available. Do not interpret an empty option as a software failure.</p>
+<h3 id="an-evening-spread-over-several-days">An evening spread over
+several days</h3>
+<p>Exit the application after recording the games completed so far.
+Reopen the same tournament file at the next session. Check any games
+left in progress; their elapsed durations continue to include the
+interruption. If your club intends separate scores and histories for
+each meeting, create separate tournament files instead and reuse the
+player list.</p>
+<h2 id="20-frequently-asked-questions">20. Frequently asked
+questions</h2>
+<p><strong>Why are some pairing cells empty?</strong><br/>
+There may be an odd number of Ready players, too few suitable opponents
+or no unused eligible pairs for that column. The program does not invent
+opponents to fill all four columns.</p>
+<p><strong>Why did the suggestions change while I was looking at
+them?</strong><br/>
+Availability, results and waiting time can alter the suggested sets.
+Verify the currently displayed opponents before confirming a pairing.
+Options are not scheduled rounds.</p>
+<p><strong>Why does the same pairing appear twice in a
+column?</strong><br/>
+It is shown from the perspective of both players. The column button
+commits that pair only once.</p>
+<p><strong>Why is my player's rating unchanged after a
+win?</strong><br/>
+The displayed rating is the organiser's base rating. Internal
+performance estimates change to improve future suggestions; they are not
+published as new Elo ratings.</p>
+<p><strong>Why does a player with fewer games have a higher
+rank?</strong><br/>
+Ranking uses total points, not winning percentage or average rating. The
+number of completed games is shown separately.</p>
+<p><strong>Can I pair opponents who are far apart in
+strength?</strong><br/>
+Yes, using Manual pairing, provided both are Ready and the tournament is
+not Closed. Use this discretion thoughtfully.</p>
+<p><strong>Can a player participate without a FIDE
+rating?</strong><br/>
+Yes. Choose the club scale or enter a suitable estimated Elo for an Elo
+tournament. A FIDE ID is not required.</p>
+<p><strong>Can I print an overview for someone who has not
+played?</strong><br/>
+Yes. Select the player in Player overviews…; the report contains the
+available summary and no completed games.</p>
+<p><strong>Why is a game duration longer than a day?</strong><br/>
+It measures elapsed wall-clock time since the pairing was registered,
+including interruptions or delayed result entry. It does not read the
+chess clocks.</p>
+<p><strong>Do I need internet access at the tournament?</strong><br/>
+No. Prepare any installation prerequisites and optional FIDE text list
+beforehand. External website links are optional and open outside the
+application.</p>
+<h2 id="21-quick-reference">21. Quick reference</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th>Control</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Create tournament</td>
+<td>File → New tournament (<code>Ctrl+N</code>)</td>
+</tr>
+<tr class="even">
+<td>Reopen tournament</td>
+<td>File → Open / resume (<code>Ctrl+O</code>)</td>
+</tr>
+<tr class="odd">
+<td>Exit</td>
+<td>File → Quit (<code>Ctrl+Q</code>)</td>
+</tr>
+<tr class="even">
+<td>Start one proposed pairing</td>
+<td>Left-click an opponent in Option 1–4</td>
+</tr>
+<tr class="odd">
+<td>Start a set of pairings</td>
+<td>Pair option 1–4</td>
+</tr>
+<tr class="even">
+<td>Inspect either player's history</td>
+<td>Right-click a pairing option</td>
+</tr>
+<tr class="odd">
+<td>Open a Ready player's overview immediately</td>
+<td>Click Last 2</td>
+</tr>
+<tr class="even">
+<td>Edit a Ready or away player</td>
+<td>Double-click their name</td>
+</tr>
+<tr class="odd">
+<td>Change away-player availability</td>
+<td>Click their status</td>
+</tr>
+<tr class="even">
+<td>Enter a quick score or cancel</td>
+<td>Click Plays</td>
+</tr>
+<tr class="odd">
+<td>Enter score and subsequent availability</td>
+<td>Select ongoing game → Result, or double-click White, Black or
+Start</td>
+</tr>
+<tr class="even">
+<td>Change board number</td>
+<td>Click Board</td>
+</tr>
+<tr class="odd">
+<td>Correct a recorded score</td>
+<td>Game history → Correct result</td>
+</tr>
+<tr class="even">
+<td>Create PDF</td>
+<td>File → Print → report → Save PDF…</td>
+</tr>
+<tr class="odd">
+<td>Increase / decrease font size</td>
+<td><code>Ctrl++</code> or <code>Ctrl+=</code> /
+<code>Ctrl+-</code></td>
+</tr>
+<tr class="even">
+<td>Reset font size</td>
+<td><code>Ctrl+0</code></td>
+</tr>
+<tr class="odd">
+<td>End new suggestions</td>
+<td>Actions → Tournament phase → Finishing</td>
+</tr>
+</tbody>
+</table>
+<p>Arena Pairing is licensed under the GNU General Public License,
+version 3. The project website, source code and issue tracker are
+available through the <a href="https://github.com/gijsbers/arena-pairing">Arena Pairing
+repository</a>. The About dialogue identifies the installed application
+version and provides project links.</p>
+</body></html>

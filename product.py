@@ -1,0 +1,11 @@
+"""Public product identity; the old QSettings namespace stays unchanged."""
+NAME = 'Arena Pairing'
+LINUX_INSTANCE = 'arena-pairing'
+LINUX_CLASS = 'ArenaPairing'
+VERSION = '1.0.0'
+DESCRIPTION = 'Flexible ad hoc pairing for chess tournaments'
+MOTTO = 'More chess, less waiting.'
+PROJECT_URL = 'https://github.com/gijsbers/arena-pairing'
+SPONSORS_URL = 'https://github.com/sponsors/gijsbers'
+KOFI_URL = 'https://ko-fi.com/gijsbers'
+GPL_URL = 'https://www.gnu.org/licenses/gpl-3.0.html'

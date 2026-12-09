@@ -1,0 +1,8 @@
+ID Number      Name                                                         Fed     Tit                          DEC26        B-year
+990000000001   Demo, Anna                                                   BEL                                  1575         1998
+990000000002   Demo, Ben                                                    BEL                                  1720         1985
+990000000003   Demo, Clara                                                  BEL                                  1890         2001
+990000000004   Demo, David                                                  BEL     CM                           2140         1993
+990000000005   Demo, Élise                                                  BEL                                  1460         2004
+990000000006   Demo, Hugo                                                   FRA                                  1815         1996
+990000000007   Demo, Lucas                                                  NED                                  1650         1989

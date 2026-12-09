@@ -1,0 +1,22 @@
+.venv*/
+__pycache__/
+*.py[cod]
+*.arena
+*.arena-*
+*.backup
+*.backup-*
+*.sqlite*
+build/
+dist/
+installer/
+*.spec
+!ArenaPairing.spec
+*.tar.gz
+*.tar.xz
+*.zip
+*.out
+core
+core.*
+
+# Local rating lists (not part of the application)
+*rating_list*.txt
